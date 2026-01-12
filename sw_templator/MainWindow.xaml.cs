@@ -19,6 +19,20 @@ namespace sw_templator
         public MainWindow()
         {
             InitializeComponent();
+
+            double widther = gdMainWindowTopBorder.RowDefinitions[0].ActualHeight;
+            double highter = gdMainWindowTopBorder.ColumnDefinitions[0].ActualWidth;
+            Rectangle recz =  new Rectangle
+            {
+                
+                Fill = Brushes.Red
+            };
+
+            Grid.SetRow(recz, 0);
+            Grid.SetColumnSpan(recz, gdMainWindowTopBorder.ColumnDefinitions.Count);
+            gdMainWindowTopBorder.Children.Add(recz);
+            
+            
         }
     }
 }

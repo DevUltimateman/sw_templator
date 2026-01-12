@@ -9,7 +9,7 @@
   </PropertyGroup>
 
   <ItemGroup>
-    <Folder Include="B\" />
+    <Folder Include="FileFetching\" />
     <Folder Include="SW_Output\" />
     <Folder Include="SW_Original\" />
   </ItemGroup>

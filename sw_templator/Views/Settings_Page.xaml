@@ -24,5 +24,47 @@
             <RowDefinition Height="*"/>
 
         </Grid.RowDefinitions>
+
+
+
+        <!-- GRID DEFINITIONS DONE -->
+        <StackPanel Orientation="Vertical"
+            Grid.Column="0" 
+            Grid.Row="0" 
+            Margin="10" >
+
+
+            <Label Content="Settings Page" 
+            HorizontalAlignment="Left" 
+            VerticalAlignment="Top" 
+            FontSize="24" 
+            Foreground="White"
+            />
+
+                    <Label Content="Lambda dambda I am leprocon anaconda." 
+             HorizontalAlignment="Left" 
+             VerticalAlignment="Center" 
+             FontSize="12" 
+             Foreground="White"
+             />  
+
+
+
+        </StackPanel>
+            
+            
+
+
+
+
+
+
+
+
+
+
     </Grid>
+
+
+    
 </Page>
